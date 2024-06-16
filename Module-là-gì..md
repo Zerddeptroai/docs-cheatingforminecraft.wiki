@@ -15,3 +15,21 @@ FailSwing: % để Đánh Hụt
 2 . Velocity/AntiKnockBack : Giảm KnockBack
 Mode: Lựa Chọn Các Cách Để Giảm KB
 Chance: % giảm KB
+3 . BackTrack : Delay Target KnockBack
+-
+-
+4 . NoSlow : Bỏ Hiệu Ứng Làm Chậm Khi Ăn / Block
+SoulSand: Bỏ Hiệu Ứng Làm Chậm Của Cát Linh Hồn
+Teleport: -
+5 . Fly : Bay 
+-
+6 .Scaffold : Đặt Block Tự Động
+PlaceDelay : Độ trễ khi đặt block
+MaxDelay : Độ trễ tối đa khi đặt block
+MinDelay: Độ Trễ tối thiểu khi đặt block 
+Eagle : - 
+Rotation Mode : Chế Độ Quay 
+MaxRotionSpeed : Tốc Độ Quay Tối Đa 
+MinRotionSpeed: Tốc Độ Quay Tối Thiểu 
+SameY: = Y
+-
